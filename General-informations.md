@@ -5,7 +5,6 @@ Links
 ## More
 
 ### Update Apache server
-# General informations
 
 Change server
 
